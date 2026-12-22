@@ -1,0 +1,60 @@
+/* 📁 practice/graybox.css：色塊只是練習用 */
+header     { background: #bbb; }
+nav a      { background: #ddd; }
+main       { max-width: 900px; margin: 0 auto; }
+.work-card { background: #eee; }
+#contact   { min-height: 80vh; }  /* 讓頁面捲得動 */
+/* ⬇ 今天寫的規則，都加在這一行下面 */
+/* 📁 graybox.css：加在「⬇ 今天寫的規則」下面 */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav { display: flex; gap: 24px; }
+/* 📁 practice/graybox.css：色塊只是練習用 */
+header     { background: #bbb; }
+nav a      { background: #ddd; }
+main       { max-width: 900px; margin: 0 auto; }
+.work-card { background: #eee; }
+#contact   { min-height: 80vh; }  /* 讓頁面捲得動 */
+/* ⬇ 今天寫的規則，都加在這一行下面 */
+
+/* ===== ① Flexbox 頁首（本節新增） ===== */
+header {
+  display: flex;                   /* 裡面的 h1、nav 排成一排 */
+  justify-content: space-between;  /* 標題貼左、導覽貼右 */
+  align-items: center;             /* 上下置中對齊 */
+}
+
+nav { display: flex; gap: 24px; }  /* 三個連結排一排，間距 24px */
+/* 📁 practice/graybox.css：色塊只是練習用 */
+header     { background: #bbb; }
+nav a      { background: #ddd; }
+main       { max-width: 900px; margin: 0 auto; }
+.work-card { background: #eee; }
+#contact   { min-height: 80vh; }  /* 讓頁面捲得動 */
+/* ⬇ 今天寫的規則，都加在這一行下面 */
+
+/* ===== ① Flexbox 頁首 ===== */
+header {
+  display: flex;                   /* 裡面的 h1、nav 排成一排 */
+  justify-content: space-between;  /* 標題貼左、導覽貼右 */
+  align-items: center;             /* 上下置中對齊 */
+}
+
+nav { display: flex; gap: 24px; }  /* 三個連結排一排，間距 24px */
+
+/* ===== ② 圖片保險與 16:9（本節新增） ===== */
+img {
+  max-width: 100%;   /* 最寬不超過外框，不撐破版面 */
+  display: block;    /* 消除圖片下方的小縫 */
+}
+
+.work-card img {
+  width: 100%;           /* 填滿卡片寬度 */
+  aspect-ratio: 16 / 9;  /* 框框固定 16:9 */
+  object-fit: cover;     /* 等比例填滿，多的裁掉 */
+  border-radius: 8px;    /* 圓角 */
+}

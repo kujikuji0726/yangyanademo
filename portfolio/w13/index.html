@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W13 作品燈箱練習</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>灰盒作品集｜作品燈箱練習</h1>
+    <button class="menu-toggle"
+            aria-expanded="false">☰ 選單</button>
+    <nav>
+      <button class="menu-close" aria-label="關閉選單">✕</button>
+      <a href="#about">關於</a>
+      <a href="#works">作品</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>關於</h2>
+      <p>灰盒只用色塊標出每一區，專心看互動。</p>
+    </section>
+    <section id="works">
+      <h2>作品</h2>
+      <div class="works-grid">
+        <article class="work-card">
+          <img src="https://placehold.co/1600x900" alt="作品一：橫的圖">
+          <h3>作品一</h3>
+          <p>橫的圖</p>
+          <button class="work-open"
+            data-title="作品一"
+            data-img="https://placehold.co/1600x900"
+            data-desc="橫的圖：燈箱看得到全圖。">查看作品</button>
+        </article>
+        <article class="work-card">
+          <img src="https://placehold.co/800x1200" alt="作品二：直的圖">
+          <h3>作品二</h3>
+          <p>直的圖</p>
+          <button class="work-open"
+            data-title="作品二"
+            data-img="https://placehold.co/800x1200"
+            data-desc="直的圖：卡片裁掉的上下都看得到。">查看作品</button>
+        </article>
+        <article class="work-card">
+          <img src="https://placehold.co/1000x1000" alt="作品三：方的圖">
+          <h3>作品三</h3>
+          <p>方的圖</p>
+          <button class="work-open"
+            data-title="作品三"
+            data-img="https://placehold.co/1000x1000"
+            data-desc="方的圖：每顆按鈕帶自己的說明。">查看作品</button>
+        </article>
+        <article class="work-card">
+          <img src="https://placehold.co/1600x500" alt="作品四：很寬的圖">
+          <h3>作品四</h3>
+          <p>很寬的圖</p>
+          <button class="work-open"
+            data-title="作品四"
+            data-img="https://placehold.co/1600x500"
+            data-desc="很寬的圖：四張卡共用一個燈箱。">查看作品</button>
+        </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>聯絡</h2>
+      <p>hello@example.com</p>
+    </section>
+  </main>
+
+  <dialog class="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close"
+              aria-label="關閉">✕</button>
+      <img class="lightbox-img" alt=""
+           src="https://placehold.co/1600x900">
+      <h3 class="lightbox-title"></h3>
+      <p class="lightbox-desc"></p>
+    </div>
+  </dialog>
+</body>
+</html>
